@@ -1,0 +1,154 @@
+{
+  "ranking_receita": [
+    [
+      "Resort Serra Azul",
+      2364547.32
+    ],
+    [
+      "Resort Costa Bahia",
+      2336449.36
+    ],
+    [
+      "Hotel Sul Palace",
+      2050091.42
+    ],
+    [
+      "Hotel Recife Praia",
+      1892731.45
+    ],
+    [
+      "Hotel Minas Business",
+      1808290.94
+    ],
+    [
+      "Hotel Atlântico Rio",
+      1803280.61
+    ],
+    [
+      "Hotel Goiânia Park",
+      1795631.69
+    ],
+    [
+      "Hotel Campinas Plaza",
+      1758814.13
+    ],
+    [
+      "Hotel Curitiba Centro",
+      1688410.5
+    ],
+    [
+      "Hotel Paulista Central",
+      1664587.1
+    ],
+    [
+      "Hotel Brasília Prime",
+      1628002.61
+    ]
+  ],
+  "grafo": {
+    "Hotel Atlântico Rio": [
+      "Hotel Goiânia Park",
+      "Hotel Recife Praia",
+      "Hotel Sul Palace"
+    ],
+    "Hotel Brasília Prime": [
+      "Hotel Campinas Plaza",
+      "Hotel Curitiba Centro",
+      "Hotel Minas Business",
+      "Hotel Paulista Central"
+    ],
+    "Hotel Campinas Plaza": [
+      "Hotel Brasília Prime",
+      "Hotel Curitiba Centro",
+      "Hotel Minas Business",
+      "Hotel Paulista Central",
+      "Resort Serra Azul"
+    ],
+    "Hotel Curitiba Centro": [
+      "Hotel Brasília Prime",
+      "Hotel Campinas Plaza",
+      "Hotel Minas Business",
+      "Hotel Paulista Central"
+    ],
+    "Hotel Goiânia Park": [
+      "Hotel Atlântico Rio",
+      "Hotel Recife Praia",
+      "Hotel Sul Palace"
+    ],
+    "Hotel Minas Business": [
+      "Hotel Brasília Prime",
+      "Hotel Campinas Plaza",
+      "Hotel Curitiba Centro",
+      "Hotel Paulista Central"
+    ],
+    "Hotel Paulista Central": [
+      "Hotel Brasília Prime",
+      "Hotel Campinas Plaza",
+      "Hotel Curitiba Centro",
+      "Hotel Minas Business",
+      "Resort Serra Azul"
+    ],
+    "Hotel Recife Praia": [
+      "Hotel Atlântico Rio",
+      "Hotel Goiânia Park",
+      "Hotel Sul Palace"
+    ],
+    "Hotel Sul Palace": [
+      "Hotel Atlântico Rio",
+      "Hotel Goiânia Park",
+      "Hotel Recife Praia"
+    ],
+    "Resort Costa Bahia": [
+      "Resort Serra Azul"
+    ],
+    "Resort Serra Azul": [
+      "Hotel Campinas Plaza",
+      "Hotel Paulista Central",
+      "Resort Costa Bahia"
+    ]
+  },
+  "bfs_origem": "Hotel Atlântico Rio",
+  "bfs_distancias": {
+    "Hotel Atlântico Rio": 0,
+    "Hotel Goiânia Park": 1,
+    "Hotel Recife Praia": 1,
+    "Hotel Sul Palace": 1
+  },
+  "cenario_booking": {
+    "observadas": 231,
+    "estimadas": 182.6135025380711,
+    "diferenca": 48.38649746192891,
+    "volume": 2333,
+    "alvo_pct": 7.8274111675126905
+  },
+  "recomendacao": "Investigar cancelamentos e políticas do canal",
+  "tempos_microssegundos": [
+    {
+      "n": 100,
+      "sequencial": 1.66,
+      "binaria": 0.575,
+      "hash": 0.033
+    },
+    {
+      "n": 1000,
+      "sequencial": 16.325,
+      "binaria": 0.841,
+      "hash": 0.035
+    },
+    {
+      "n": 9850,
+      "sequencial": 163.364,
+      "binaria": 1.168,
+      "hash": 0.033
+    }
+  ],
+  "plano_sql": [
+    [
+      3,
+      0,
+      0,
+      "SEARCH reservas USING INDEX idx_reservas_data_reserva (data_reserva>? AND data_reserva<?)"
+    ]
+  ],
+  "validacao": "Busca, ordenação, lista/fila/pilha, grafo, árvore de regras, CRUD e cenário testados."
+}

@@ -1,0 +1,20 @@
+DATAPLANNER — REDE DE HOTÉIS — FHO 2026
+
+1. Extraia todo o ZIP.
+2. Execute ABRIR_DATAPLANNER.bat (Windows, Python 3.10+ instalado).
+3. Abra http://127.0.0.1:8000 se necessário.
+
+CÓDIGOS PARA A DEFESA
+notebooks/DataPlanner_Limpeza_Dados_Hoteis_VSCode(1).ipynb — limpeza e auditoria.
+notebooks/Analise_Estatistica_Agrupamentos_Series_Hoteis.ipynb — estatística, PCA, K-means e séries temporais.
+notebooks/03_Aprendizado_Supervisionado.ipynb — previsão de cancelamento e avaliação.
+notebooks/04_Banco_SQL_Algoritmos.ipynb — banco, SQL e estruturas de dados.
+preparar.py, schema.sql, consultas.sql — preparação e consultas do banco.
+modelos.py — reprodução dos modelos.
+algoritmos.py — algoritmos e cenários.
+app.py, index.html — servidor e interface.
+testar.py — testes automatizados.
+
+Os quatro notebooks têm saídas de execução salvas. Para executar novamente, consulte README.md; a reprodução integral dos dois originais não foi refeita nesta revisão. Os 10 testes do sistema foram executados em 07/12/2026. A interface é um protótipo local somente leitura; teste no computador da apresentação.
+
+VALIDACAO 09/12/2026: 10 testes automatizados aprovados; painel, filtro Curitiba, modelos e cenario conferidos no navegador. Leitura UTF-8 dos JSONs corrigida para Windows.

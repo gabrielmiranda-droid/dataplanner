@@ -1,0 +1,23 @@
+{
+  "agrupamento": {
+    "k": 2,
+    "silhueta": 0.17916760006109667,
+    "pca_2d": 0.48453568347842313
+  },
+  "temporal": {
+    "modelo": "Holt-Winters semanal",
+    "dias": 608,
+    "treino": 496,
+    "validacao": 84,
+    "teste": 28,
+    "fim_base": "2026-08-31",
+    "modelo_teste": {
+      "MAE": 3.3575971322840426,
+      "RMSE": 4.212630510470692
+    },
+    "referencia": {
+      "MAE": 3.4642857142857144,
+      "RMSE": 3.959617586152914
+    }
+  }
+}

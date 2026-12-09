@@ -1,0 +1,29 @@
+test_algoritmos (__main__.Testes.test_algoritmos) ... ok
+test_cenario (__main__.Testes.test_cenario) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/cenario?canal=Booking&alvo=7.8274111675 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/cenario?canal=Booking&alvo=101 HTTP/1.1" 400 -
+ok
+test_consulta (__main__.Testes.test_consulta) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/reservas?busca=RES-0000001 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/reserva?id=RES-0000001 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/reservas?pagina=2 HTTP/1.1" 200 -
+ok
+test_exportacao (__main__.Testes.test_exportacao) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/exportar?hotel=Hotel+Curitiba+Centro HTTP/1.1" 200 -
+ok
+test_filtros (__main__.Testes.test_filtros) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel?hotel=Hotel+Curitiba+Centro HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel?hotel=Inexistente HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel?quarto=__NULL__ HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel?inicio=2030-01-01 HTTP/1.1" 200 -
+ok
+test_indicadores (__main__.Testes.test_indicadores) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel? HTTP/1.1" 200 -
+ok
+test_integridade (__main__.Testes.test_integridade) ... ok
+test_modelos (__main__.Testes.test_modelos) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/modelos? HTTP/1.1" 200 -
+ok
+test_pagina (__main__.Testes.test_pagina) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET / HTTP/1.1" 200 -
+ok
+test_segurança_sql (__main__.Testes.test_segurança_sql) ... 127.0.0.1 - - [07/Dec/2026 14:13:45] "GET /api/painel?hotel=%27+OR+1%3D1+-- HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.696s
+
+OK
