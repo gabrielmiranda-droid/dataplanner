@@ -33,3 +33,13 @@ Teste o `.bat` no computador que levarão. Confirme que os cartões mostram 9.85
 ## Download para a apresentação
 
 A [versão v1.0.0](https://github.com/gabrielmiranda-droid/dataplanner/releases/tag/v1.0.0) inclui o ZIP original recebido e o pacote com a correção de acentuação. Prefira `DataPlanner_Apresentacao.zip` para executar. O GitHub guarda os arquivos; o painel roda localmente com Python.
+
+## Apresentar no Galaxy Tab S9 (Android)
+
+Abra https://gabrielmiranda-droid.github.io/dataplanner/ no Chrome com internet. Aguarde a mensagem **Pronto para uso sem internet neste navegador**. Use o menu do Chrome para adicionar à tela inicial, se desejar. Antes de sair, ative o modo avião, recarregue e teste os filtros. Use o mesmo navegador, sem modo anônimo; limpar os dados do navegador remove a cópia offline.
+
+Não precisa de BAT, Python ou notebook ligado. As 9.850 reservas estão incluídas na página; filtros, detalhes, gráficos, cenários e exportação CSV funcionam no navegador. Os resultados dos modelos são pré-calculados, sem novo treinamento. A consulta usa uma cópia exportada do SQLite. O botão **Baixar cópia HTML** oferece um backup; a abertura de arquivos locais depende do aplicativo do Android, então prefira o site preparado para uso offline.
+
+A versão Windows continua disponível. Para reconstruir a versão tablet: `python build_tablet.py`. Para conferir equivalência com o SQLite: `python test_tablet.py`. A pasta `docs/` é publicada pelo GitHub Pages.
+
+Validação em 10/12/2026: teste automatizado de equivalência de indicadores, filtros, busca, detalhes, cenários e CSV aprovado; 10 testes originais aprovados. Layout conferido em viewport vertical de 800 × 1280. Página recarregada e filtro de Curitiba (938 reservas) usado com o servidor local desligado, usando cache offline. Não foi testado fisicamente no Tab S9.
